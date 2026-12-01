@@ -141,7 +141,7 @@
       "url": "_framework\/icudt.dat"
     },
     {
-      "hash": "sha256-GFECZ1TqEr1omJGLOzwCUTbZFgvzuVYhH6J\/w4wK1fQ=",
+      "hash": "sha256-LS+7diz+YipDCAe2nPn4WIxonOScw3IGAWacfuWbkKU=",
       "url": "_framework\/blazor.boot.json"
     },
     {
@@ -377,7 +377,7 @@
       "url": "_framework\/Newtonsoft.Json.dll"
     },
     {
-      "hash": "sha256-byKa3Zs5U5Kqc4SafdZeutZqvZvyIWCOFe8AoBHPsJc=",
+      "hash": "sha256-fBmoO1eOawqFez2w51\/scYOphchJcc8NeE+y05CCLj8=",
       "url": "_framework\/PaginaToros.Client.dll"
     },
     {
@@ -1001,5 +1001,5 @@
       "url": "_content\/Radzen.Blazor\/Radzen.Blazor.js"
     }
   ],
-  "version": "TUb4a42W"
+  "version": "6QjMiG5E"
 };
